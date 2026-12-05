@@ -1,0 +1,15 @@
+- [ ] Task: Build validated World Bank ingestion
+  - Acceptance: Raw employment/population indicators are downloaded or fixture-loaded and normalized by country/year.
+  - Verify: `python scripts/run_ingestion.py`
+- [ ] Task: Build and compare forecasting models
+  - Acceptance: Baseline, linear trend, and ridge time-series models are evaluated with time-ordered splits.
+  - Verify: `python scripts/train_models.py`
+- [ ] Task: Expose prediction API and metrics
+  - Acceptance: `/health`, `/predict` country/all modes, and `/metrics` work.
+  - Verify: API test suite
+- [ ] Task: Add isolated unit tests and logging
+  - Acceptance: API, model, and logger tests use temporary files and pass with one command.
+  - Verify: `python scripts/run_tests.py`
+- [ ] Task: Containerize and document
+  - Acceptance: Docker build succeeds and README provides setup and public submission instructions.
+  - Verify: Docker build and `/health` smoke test

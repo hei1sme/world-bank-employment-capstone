@@ -1,0 +1,4 @@
+model,mae
+linear_trend,3.315866100213801e-14
+ridge_trend,0.08750000000002937
+last_value_baseline,0.21000000000000085
